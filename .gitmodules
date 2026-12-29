@@ -1,0 +1,48 @@
+[submodule "cadlyre"]
+	path = cadlyre
+	url = ../cadlyre.git
+[submodule "chelys-recipes"]
+	path = chelys-recipes
+	url = ../chelys-recipes.git
+[submodule "circlyre"]
+	path = circlyre
+	url = ../circlyre.git
+[submodule "codelyre"]
+	path = codelyre
+	url = ../codelyre.git
+[submodule "core"]
+	path = core
+	url = ../core.git
+[submodule "data"]
+	path = data
+	url = ../data.git
+[submodule "examples"]
+	path = examples
+	url = ../examples.git
+[submodule "explyre"]
+	path = explyre
+	url = ../explyre.git
+[submodule "ide-extension_puter-everything"]
+	path = ide-extension_puter-everything
+	url = ../ide-extension_puter-everything.git
+[submodule "lyrelabs-python"]
+	path = lyrelabs-python
+	url = ../lyrelabs-python.git
+[submodule "lyrelabs.github.io"]
+	path = lyrelabs.github.io
+	url = ../lyrelabs.github.io.git
+[submodule "lyrelabs"]
+	path = lyrelabs
+	url = ../lyrelabs.git
+[submodule "mlyre"]
+	path = mlyre
+	url = ../mlyre.git
+[submodule "scilyre"]
+	path = scilyre
+	url = ../scilyre.git
+[submodule "simlyre"]
+	path = simlyre
+	url = ../simlyre.git
+[submodule "texlyre"]
+	path = texlyre
+	url = ../texlyre.git
