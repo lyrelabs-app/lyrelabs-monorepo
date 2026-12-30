@@ -1,6 +1,9 @@
 [submodule "cadlyre"]
 	path = cadlyre
 	url = ../cadlyre.git
+[submodule "chelys"]
+	path = chelys
+	url = ../chelys.git
 [submodule "chelys-recipes"]
 	path = chelys-recipes
 	url = ../chelys-recipes.git
@@ -25,6 +28,9 @@
 [submodule "ide-extension_puter-everything"]
 	path = ide-extension_puter-everything
 	url = ../ide-extension_puter-everything.git
+[submodule "infrastructure"]
+	path = infrastructure
+	url = ../infrastructure.git
 [submodule "lyrelabs-python"]
 	path = lyrelabs-python
 	url = ../lyrelabs-python.git
@@ -46,3 +52,6 @@
 [submodule "texlyre"]
 	path = texlyre
 	url = ../texlyre.git
+[submodule "upptime"]
+	path = upptime
+	url = ../upptime.git

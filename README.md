@@ -11,7 +11,7 @@ This repository pins a set of compatible revisions of the LyreLabs applications,
 
 ## Clone and build for development
 
-Use a GitHub account with read access to the parent and all 16 submodules. Install Node.js 24 or newer, npm, tar and unzip.
+Use a GitHub account with read access to the parent and all 19 submodules. Install Node.js 24 or newer, npm, tar and unzip.
 
 ```sh
 git clone --recurse-submodules git@github.com:lyrelabs-app/lyrelabs-monorepo.git
@@ -39,6 +39,9 @@ For an existing clone, run `git submodule update --init --recursive` from the pa
 | [simlyre](https://github.com/lyrelabs-app/simlyre) | Simulation, physics and robotics |
 | [texlyre](https://github.com/lyrelabs-app/texlyre) | Collaborative writing and typesetting |
 | [ide-extension_puter-everything](https://github.com/lyrelabs-app/ide-extension_puter-everything) | Additional IDE editors and viewers |
+| [chelys](https://github.com/lyrelabs-app/chelys) | Desktop and headless service host |
+| [infrastructure](https://github.com/lyrelabs-app/infrastructure) | Shared collaboration servers and application backends |
+| [upptime](https://github.com/lyrelabs-app/upptime) | Availability checks and service status |
 | [chelys-recipes](https://github.com/lyrelabs-app/chelys-recipes) | Chelys services and execution recipes |
 | [examples](https://github.com/lyrelabs-app/examples) | Versioned projects, datasets and source files |
 | [lyrelabs-python](https://github.com/lyrelabs-app/lyrelabs-python) | Python metrics and task output client |
